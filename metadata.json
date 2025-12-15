@@ -1,0 +1,9 @@
+{
+  "name": "Farmer's Friend",
+  "description": "A comprehensive mobile-first farming companion app featuring AI-powered crop disease detection, crop library, and weather insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
